@@ -1,0 +1,23 @@
+<header class="site-header" role="banner">
+  <nav class="nav container" aria-label="Primary">
+    <a href="/" class="logo" aria-label="<%= content.site.name %> home">
+      <svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28" class="logo__mark">
+        <rect x="0" y="0" width="12" height="12" rx="2"></rect>
+        <rect x="16" y="0" width="12" height="12" rx="2"></rect>
+        <rect x="0" y="16" width="12" height="12" rx="2"></rect>
+        <rect x="16" y="16" width="12" height="12" rx="2"></rect>
+      </svg>
+      <span class="logo__text"><%= content.site.name %></span>
+    </a>
+    <button class="nav__toggle" aria-expanded="false" aria-controls="navMenu">Menu</button>
+    <ul id="navMenu" class="nav__menu">
+      <li><a href="/programs">Programs</a></li>
+      <li><a href="/how-it-works">How It Works</a></li>
+      <li><a href="/tutors">Tutors</a></li>
+      <li><a href="/about">About</a></li>
+      <li><a href="/blog">Resources</a></li>
+      <li><a href="/faq">FAQ</a></li>
+      <li><a class="btn btn--primary btn--small" href="/how-it-works#book"><%= content.homepage.hero.cta_primary %></a></li>
+    </ul>
+  </nav>
+</header>

@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resources • Blog • <%= content.site.name %></title>
+<meta name="description" content="Guides and ideas for parents raising future‑ready thinkers, ages 5–15.">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/css/styles.css"></head>
+<body data-page="blog"><a class="skip-link" href="#main">Skip to content</a><% include partials/header %><main id="main" tabindex="-1">
+<section class="page-hero"><div class="container narrow"><h1>Resources</h1><p class="lead">Ideas to help your child think clearly, build boldly, and present confidently.</p></div></section>
+<section class="section"><div class="container"><div class="blog-grid">
+<% (content.blog.posts||[]).forEach(function(p){ %><article class="card reveal"><h3><a href="#"><%= p.title %></a></h3><p><%= p.desc %></p></article><% }) %>
+</div></div></section></main><% include partials/footer %></body></html>

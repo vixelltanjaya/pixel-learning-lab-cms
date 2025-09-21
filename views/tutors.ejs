@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tutors • Meet Our Mentors • <%= content.site.name %></title>
+  <meta name="description" content="Meet our vetted mentors and learn how to join our team to shape the future.">
+  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body data-page="tutors">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <%- include('partials/header') %>
+  <main id="main" tabindex="-1">
+
+    <section class="page-hero">
+      <div class="container narrow">
+        <h1>Meet Our Mentors</h1>
+        <p class="lead">Engineers, designers, data enthusiasts, and scholars who love to teach.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container narrow">
+        <% (content.tutors.intro||[]).forEach(function(p){ %>
+          <p><%= p %></p>
+        <% }) %>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Featured Mentors</h2>
+        <div class="grid-3 tutor-grid">
+          <% (content.tutors.featured||[]).forEach(function(m, i){ %>
+            <article class="tutor-card reveal" data-index="<%= i %>">
+              <div class="flip" tabindex="0" role="button" aria-pressed="false" aria-label="See <%= m.name %> summary">
+                <!-- FRONT -->
+                <div class="flip__face tutor-front">
+                  <div class="tutor-media">
+                    <% if (m.photo){ %>
+                      <img class="tutor-photo" src="<%= m.photo %>" alt="Photo of <%= m.name %>">
+                    <% } else { %>
+                      <div class="avatar" aria-hidden="true"><%= m.avatar || "👩‍💻" %></div>
+                    <% } %>
+                  </div>
+                  <div class="tutor-info">
+                    <h3 class="tutor-name"><%= m.name %></h3>
+                    <p class="tutor-line"><%= m.line %></p>
+                    <p class="tutor-tagline"><%= m.tagline || "Tap to view resume" %></p>
+                  </div>
+                </div>
+                <!-- BACK -->
+                <div class="flip__face flip__back tutor-back">
+                  <h3 class="tutor-name"><%= m.name %></h3>
+                  <p class="tutor-resume"><%= m.resume || "This mentor loves turning complex ideas into simple, doable steps. Ask about their favorite project!" %></p>
+                  <% if (m.skills){ %><p class="tutor-skills"><strong>Focus:</strong> <%= m.skills %></p><% } %>
+                  <div class="tutor-actions">
+                    <a class="btn btn--primary btn--small" href="/how-it-works#book">Book <%= m.name %></a>
+                    <button class="btn btn--ghost btn--small flip-close" type="button">Back</button>
+                  </div>
+                </div>
+              </div>
+            </article>
+          <% }) %>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="join">
+      <div class="container narrow">
+        <h2>Join a Mission to Shape the Future</h2>
+        <p><%= content.tutors.joinText %></p>
+        <p><a class="btn btn--primary" href="#apply"><%= content.tutors.joinCta %></a> and turn your expertise into a learner’s turning point.</p>
+      </div>
+    </section>
+
+  </main>
+  <%- include('partials/footer') %>
+</body>
+</html>

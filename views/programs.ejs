@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Programs • The Pixel Pathway • <%= content.site.name %></title>
+    <meta name="description" content="A single, continuous journey from age 1 to 18 across six coding levels, plus on-demand accelerators.">
+    <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/css/styles.css"></head>
+    <body data-page="programs"><a class="skip-link" href="#main">Skip to content</a><%- include('partials/header') %><main id="main" tabindex="-1">
+    <section class="page-hero"><div class="container narrow"><h1>The Pixel Pathway</h1>
+    <p class="lead">From seed to master builder—one continuous journey from age 1 to 18.</p></div></section>
+    <section class="section" id="levels"><div class="container"><h2>Coding Levels (1–6)</h2><div class="levels grid-3">
+    <% (content.programs.levels||[]).forEach(function(l, idx){ %><article class="card reveal">
+    <h3><%= (idx+1) %>) <%= l.name %> <span class="badge"><%= l.tag %></span></h3>
+    <p><strong>Core focus:</strong> <%= l.core %></p><p><strong>Key skills:</strong> <%= l.skills %></p>
+    <p><strong>Final project:</strong> <%= l.final %></p></article><% }) %></div></div></section>
+    <section class="section section--alt" id="accelerators"><div class="container narrow"><h2>Math & English Accelerators</h2>
+    <p>Our <strong>Accelerator Programs</strong> are on-demand modules that strengthen the Coding pathway exactly when learners need it. They’re targeted boosts tied to active projects.</p>
+    <ul class="checklist"><% (content.programs.accelerators||[]).forEach(function(a){ %>
+    <li><strong><%= a.title %>:</strong> <%= a.text %></li><% }) %></ul>
+    <p><a class="btn btn--primary" href="/how-it-works#book">Book a Trial</a></p></div></section>
+    </main><%- include('partials/footer') %></body></html>
+    

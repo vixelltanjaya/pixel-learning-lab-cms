@@ -1,0 +1,49 @@
+<footer class="site-footer">
+  <div class="container footer__grid">
+    <div>
+      <div class="footer__brand">
+        <svg aria-hidden="true" width="28" height="28" viewBox="0 0 28 28" class="logo__mark">
+          <rect x="0" y="0" width="12" height="12" rx="2"></rect>
+          <rect x="16" y="0" width="12" height="12" rx="2"></rect>
+          <rect x="0" y="16" width="12" height="12" rx="2"></rect>
+          <rect x="16" y="16" width="12" height="12" rx="2"></rect>
+        </svg>
+        <span><%= content.site.name %></span>
+      </div>
+      <p class="text-muted">Coding + Math + English from ages 1–18.</p>
+      <ul class="list-plain footer__contact">
+        <li><a href="mailto:<%= content.site.email %>"><%= content.site.email %></a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="footer__title">Programs</h4>
+      <ul class="list-plain">
+        <li><a href="/programs#levels">Coding Levels</a></li>
+        <li><a href="/programs#accelerators">Accelerators</a></li>
+        <li><a href="/how-it-works#book">Book a Trial</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="footer__title">Company</h4>
+      <ul class="list-plain">
+        <li><a href="/about">About</a></li>
+        <li><a href="/tutors#join">Become a Tutor</a></li>
+        <li><a href="/blog">Resources</a></li>
+        <li><a href="/faq">FAQ</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="footer__title">Newsletter</h4>
+      <form class="newsletter" action="#" method="post" onsubmit="event.preventDefault();alert('Thanks for subscribing!');">
+        <label for="news-email" class="sr-only">Email</label>
+        <input id="news-email" type="email" name="email" placeholder="you@example.com" required>
+        <button class="btn btn--primary" type="submit">Subscribe</button>
+      </form>
+      <p class="tiny text-muted">We respect your privacy. Unsubscribe anytime.</p>
+    </div>
+  </div>
+  <div class="container footer__legal">
+    <small>© <span id="year"></span> <%= content.site.name %>. All rights reserved.</small>
+  </div>
+</footer>
+<script src="/assets/js/main.js"></script>

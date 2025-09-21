@@ -1,0 +1,221 @@
+{
+  "site": {
+    "name": "Pixel Learning Lab",
+    "email": "hello@pixellearninglab.example"
+  },
+  "homepage": {
+    "hero": {
+      "title": "Build Their Future, Pixel by Pixel",
+      "subtitle": "A continuous 1–18 learning journey where Coding grows alongside foundational Math and English—so logic, language, and technology develop together.",
+      "cta_primary": "Start Their Journey",
+      "cta_secondary": "Explore Our Programs"
+    },
+    "bullets": [
+      "Integrated Coding + Math + English",
+      "Personalized 1:1 & small‑group learning",
+      "Projects, demos, and real portfolios"
+    ],
+    "how": [
+      {
+        "icon": "🎯",
+        "title": "Set a Goal",
+        "text": "Tell us where your child is today and what they want to achieve."
+      },
+      {
+        "icon": "🔍",
+        "title": "Match a Tutor",
+        "text": "We pair you with a mentor whose style and expertise fit your learner."
+      },
+      {
+        "icon": "🚀",
+        "title": "Start & Personalize",
+        "text": "Begin a tailored plan that adapts every week for visible progress."
+      }
+    ],
+    "testimonials": [
+      {
+        "by": "A Parent",
+        "quote": "The mix of Coding, Math, and English finally clicked for my son—his logic improved and his writing got sharper within weeks."
+      },
+      {
+        "by": "Student, age 10",
+        "quote": "Ms. Hana makes hard things feel easy. I actually look forward to debugging now!"
+      },
+      {
+        "by": "Student, age 17",
+        "quote": "My capstone app and presentation got me an internship interview—and I knew exactly how to pitch it."
+      }
+    ]
+  },
+  "about": {
+    "mission": "At Pixel Learning Lab, we’re closing the tech talent gap by growing well‑rounded innovators from the earliest years. We believe great coders are built on strong logic and clear communication. By integrating Coding with foundational Math and English from ages 1–18, we develop thinkers who can create, collaborate, and lead.",
+    "philosophy": [
+      "Technology is built on two essential languages: Math and English. Math is the language of logic—patterns, structures, and problem‑solving. It teaches students to reason clearly, break challenges into steps, and verify results. English is the language of collaboration—ideas, narratives, and persuasion. It helps learners explain decisions, document work, and align teams.",
+      "When students learn Coding alongside these two pillars, progress accelerates. Loops, variables, and data types make far more sense when grounded in mathematical thinking. Similarly, projects become meaningful when students can pitch an idea, write readable comments, and present their work to others. That’s why our pathway blends Coding, Math, and English from age 1 to 18: each discipline strengthens the others.",
+      "We scaffold the journey: concrete play and pre‑coding patterns in early years, visual/block programming in primary years, then Python, web, data, and product thinking in secondary years. At every stage, we pair technical rigor with communication practice—short write‑ups, live demos, and constructive feedback. The result is not just “kids who can code,” but emerging creators who think critically, communicate clearly, and build responsibly."
+    ],
+    "founderNote": [
+      "I started Pixel Learning Lab after tutoring bright students who could memorize syntax but struggled to explain their thinking—or had strong writing yet felt lost in logic. The pattern was clear: we were teaching Coding in isolation.",
+      "Children don’t become innovators by stacking skills in silos. They grow when logic, language, and technology reinforce one another. That’s why we built a single, continuous pathway from age 1 to 18 where Coding travels with foundational Math and English. We focus on clarity of thought before clever tricks, on communication before complexity, and on projects that feel real and useful.",
+      "Every lesson we design asks, “Can they explain it? Can they improve it? Can they share it?” I’ve seen the confidence that emerges when students answer “yes.” That’s the heart of Pixel Learning Lab—helping young people think well, build boldly, and speak for their work."
+    ]
+  },
+  "programs": {
+    "levels": [
+      {
+        "name": "Pixel Seeds",
+        "tag": "Early Years",
+        "core": "Curiosity, patterns, and pre‑coding play.",
+        "skills": "Sequencing routines, spotting shapes and counts, giving simple instructions, storytelling vocabulary; gentle Math (sorting, comparing, patterns) and early English (listening, describing).",
+        "final": "A parent‑child “instruction story” or mini “robot helper” game using tangible cards, building comfort with order and clear language."
+      },
+      {
+        "name": "Pixel Sprouts",
+        "tag": "Foundations",
+        "core": "Visual/block coding and logic habits.",
+        "skills": "Events, sequences, loops, simple conditionals, coordinates, sprites, debugging; Math links to counting, angles, measurement; English links to labeling and short explanations.",
+        "final": "A playable mini‑game or animated story with a one‑minute “show and tell,” building comfort with computational thinking."
+      },
+      {
+        "name": "Pixel Explorers",
+        "tag": "Confidence",
+        "core": "From making to understanding why things work.",
+        "skills": "Variables, conditionals, multi‑sprite interactions, timers, scoring, basic data; Math links to fractions, probability, vectors; English focuses on planning and revision.",
+        "final": "An arcade‑style game or simulation with documented rules and a short demo script; students iterate with testing and improvements."
+      },
+      {
+        "name": "Pixel Builders",
+        "tag": "Python Entry",
+        "core": "Transition from blocks to Python.",
+        "skills": "Syntax, data types, functions, lists/dicts, I/O, modular thinking; Math support for expressions and graphs; English for docstrings and clear commits.",
+        "final": "A Python mini‑app (e.g., text adventure, quiz engine, simple data‑viz) with a README explaining problem, approach, and next steps."
+      },
+      {
+        "name": "Pixel Creators",
+        "tag": "Product",
+        "core": "Building usable things for real people.",
+        "skills": "HTML/CSS/JS, APIs, basic databases, Git, OOP, and usability testing; Math for scaling and data displays; English for user stories and presentations.",
+        "final": "A deployed web app or polished game with a usability report and recorded demo; students collaborate and ship iterative releases."
+      },
+      {
+        "name": "Pixel Masters",
+        "tag": "Portfolio",
+        "core": "Depth, responsibility, and impact.",
+        "skills": "Specialize in advanced Python, data & ML, game engines, or security basics; plus SQL, APIs, testing, and documentation.",
+        "final": "A capstone with portfolio site, GitHub repos, and live demo talk, articulating problem framing, ethics, and trade‑offs."
+      }
+    ],
+    "accelerators": [
+      {
+        "title": "Math for Game Dev",
+        "text": "Vectors, angles, and collision logic to improve game physics."
+      },
+      {
+        "title": "English for Tech Presentations",
+        "text": "Narrative, slide flow, and delivery for showcase day."
+      },
+      {
+        "title": "Algebra for Python",
+        "text": "Expressions, functions, and graphing for accurate simulations."
+      }
+    ]
+  },
+  "how": {
+    "steps": [
+      {
+        "icon": "📝",
+        "title": "Step 1: Create Your Profile & Set Your Goals",
+        "text": "Tell us your learner’s age, interests, and comfort with Coding, Math, and English. Share a short goal—beat frustration, build a game, ace Python basics, or prep a portfolio."
+      },
+      {
+        "icon": "🔎",
+        "title": "Step 2: Browse & Filter for Your Perfect Tutor",
+        "text": "Explore mentor profiles by expertise, teaching style, schedule, and languages. Read bios and reviews, compare strengths, and shortlist the best fit in minutes."
+      },
+      {
+        "icon": "🪄",
+        "title": "Step 3: Meet Your Tutor (The Interactive Card)",
+        "text": "Open a flippable profile card with an intro video, sample mini‑lesson, and project examples. Get a feel for personality, clarity, and classroom vibe before you commit."
+      },
+      {
+        "icon": "🚀",
+        "title": "Step 4: Book a Session & Start Learning",
+        "text": "Pick a time, choose a plan, and launch. Your tutor adapts pacing and projects weekly, and you’ll see progress updates aligned to your goals."
+      }
+    ],
+    "perfectMatch": "Our Perfect Match system goes beyond availability. Filter tutors by teaching style (gentle coach, structured planner, fast‑paced challenger), specializations (Python, web, data, game dev, early years), and languages. Each flippable tutor card includes an intro video, sample work, and a mini‑lesson, so families can connect with the person behind the profile and choose with confidence."
+  },
+  "tutors": {
+    "intro": [
+      "At Pixel Learning Lab, tutors are mentors—engineers, designers, data enthusiasts, and passionate university scholars who love teaching. They bring real‑world experience and a gift for clarity, translating complex ideas into steps your child can follow.",
+      "Our vetting is rigorous: skill assessments, demo lessons, reference checks, and training in child‑safe, inclusive practices. We observe teaching samples for empathy, pacing, and feedback quality, and we coach mentors continuously with shared lesson libraries and peer reviews. Whether your learner is taking first steps in block coding or tackling Python projects and presentations, they’ll be guided by someone who cares about both accuracy and encouragement—so progress feels steady, visible, and motivating."
+    ],
+    "featured": [
+      {
+        "avatar": "👩‍💻",
+        "name": "Hana",
+        "line": "Python • Game Dev • Gentle coach"
+      },
+      {
+        "avatar": "🧑‍💻",
+        "name": "Arif",
+        "line": "Web • JS • Structured planner"
+      },
+      {
+        "avatar": "👩‍🔬",
+        "name": "Nina",
+        "line": "Data • Python • Fast‑paced challenger"
+      }
+    ],
+    "joinText": "Make a real impact—mentor the next generation of makers. At Pixel Learning Lab, you’ll teach Coding supported by Math and English accelerators, helping students think clearly and communicate confidently. Enjoy flexible scheduling, curriculum support, and ongoing coaching. Bring your industry or academic experience, your empathy, and your love for building. We’ll handle the matching; you bring the spark.",
+    "joinCta": "Apply today"
+  },
+  "blog": {
+    "posts": [
+      {
+        "title": "7 Everyday Habits That Build a Future‑Ready Thinker (Ages 5–12)",
+        "desc": "Simple routines that grow curiosity, logic, and communication at home."
+      },
+      {
+        "title": "Block Coding vs. Python: When Should Kids Switch—and Why?",
+        "desc": "Understand timing, signs of readiness, and how to make the transition smooth."
+      },
+      {
+        "title": "Math in Disguise: The Hidden Concepts Behind Your Child’s Favorite Games",
+        "desc": "From vectors to probability—see the math that powers gameplay."
+      },
+      {
+        "title": "From Screen Time to Maker Time: Turning Play into Projects",
+        "desc": "Practical steps to convert interests into creative builds and presentations."
+      },
+      {
+        "title": "How to Coach a Great Tech Presentation (Even If You’re Not “Techy”)",
+        "desc": "Frameworks and checklists for clear storytelling and confident delivery."
+      }
+    ]
+  },
+  "faq": {
+    "items": [
+      {
+        "q": "What makes Pixel Learning Lab different from other coding schools?",
+        "a": "We integrate Coding with foundational Math and English from ages 1–18. Students don’t just learn syntax; they learn to think logically and communicate clearly—skills that power real projects and portfolios."
+      },
+      {
+        "q": "My child has no experience. Which level should they start at?",
+        "a": "No problem. We begin with a short diagnostic and goal chat. Most beginners start in Pixel Sprouts (block coding) or Pixel Seeds (pre‑coding play for early years). We’ll recommend the best fit and adjust quickly if needed."
+      },
+      {
+        "q": "How are tutors selected and vetted?",
+        "a": "Every mentor passes skill assessments, a demo lesson, reference checks, and training in pedagogy and safety. We track feedback and provide ongoing coaching to ensure consistently great experiences."
+      },
+      {
+        "q": "What is the time commitment per week?",
+        "a": "Most families choose 1–2 sessions per week (45–60 minutes each) plus optional practice. We adapt frequency to your goals, schedule, and pace of progress."
+      },
+      {
+        "q": "Do you offer trial classes?",
+        "a": "Yes. Book a low‑commitment trial to meet your tutor, experience a mini‑lesson, and confirm the level is right before purchasing a plan."
+      }
+    ]
+  }
+}

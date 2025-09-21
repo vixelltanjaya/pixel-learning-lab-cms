@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title><%= title %> • Admin • <%= content.site.name %></title><link rel="stylesheet" href="/assets/css/styles.css">
+<style>.admin-wrap{max-width:920px;margin:24px auto;padding:16px}.admin-nav{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0 20px}
+.field{margin-bottom:12px}textarea.json{font-family:ui-monospace,Menlo,Consolas,monospace;min-height:380px}
+.flash{padding:10px;border:1px solid #22c55e33;background:#22c55e0f;border-radius:10px;margin:8px 0}.danger{border-color:#ef444433;background:#ef44440f}
+.card{margin-bottom:14px}.admin-header{display:flex;align-items:center;justify-content:space-between}.admin-header h1{margin:0}</style></head><body>
+<div class="admin-wrap"><div class="admin-header"><h1>Admin • <%= content.site.name %></h1><div>
+<a class="btn btn--ghost btn--small" href="/">View site</a><a class="btn btn--small" href="/admin/logout">Log out</a></div></div>
+<nav class="admin-nav"><a class="btn btn--ghost btn--small" href="/admin">Dashboard</a>
+<a class="btn btn--ghost btn--small" href="/admin/homepage">Quick Edit: Homepage</a>
+<a class="btn btn--ghost btn--small" href="/admin/faq">Quick Edit: FAQ</a>
+<a class="btn btn--ghost btn--small" href="/admin/content">Advanced: JSON Editor</a></nav><% if (flash){ %><div class="flash"><%= flash %></div><% } %>
+<div class="card"><h2>Homepage Hero</h2>
+<form method="post" action="/admin/homepage/hero"><div class="grid-3">
+<label>Title<input type="text" name="title" value="<%- content.homepage.hero.title %>"></label>
+<label>Subtitle<input type="text" name="subtitle" value="<%- content.homepage.hero.subtitle %>"></label>
+<label>Primary CTA<input type="text" name="cta_primary" value="<%- content.homepage.hero.cta_primary %>"></label></div>
+<label>Secondary CTA<input type="text" name="cta_secondary" value="<%- content.homepage.hero.cta_secondary %>"></label>
+<button class="btn btn--primary" type="submit">Save Hero</button></form></div>
+<div class="card"><h2>Homepage Bullets</h2>
+<form method="post" action="/admin/homepage/bullets"><label>Bullets (one per line)
+<textarea name="bullets" rows="4"><%- (content.homepage.bullets||[]).join('\n') %></textarea></label>
+<button class="btn btn--primary" type="submit">Save Bullets</button></form></div>
+<div class="card"><h2>Testimonials</h2>
+<form method="post" action="/admin/homepage/testimonials"><label>JSON array of testimonials
+<textarea name="testimonials" class="json"><%- JSON.stringify(content.homepage.testimonials||[], null, 2) %></textarea></label>
+<button class="btn btn--primary" type="submit">Save Testimonials</button></form></div>
+</div></body></html>

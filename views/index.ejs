@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <title><%= content.homepage.hero.title %> • <%= content.site.name %></title>
+    <meta name="description" content="<%= content.homepage.hero.subtitle %>">
+    <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/css/styles.css"></head>
+    <body data-page="home"><a class="skip-link" href="#main">Skip to content</a><%- include('partials/header') %><main id="main" tabindex="-1">
+    <section class="hero"><div class="container hero__grid"><div class="hero__content">
+    <h1 class="hero__title"><%= content.homepage.hero.title %></h1>
+    <p class="hero__subtitle"><%= content.homepage.hero.subtitle %></p>
+    <div class="hero__actions"><a class="btn btn--primary btn--large" href="/how-it-works#book"><%= content.homepage.hero.cta_primary %></a>
+    <a class="btn btn--ghost btn--large" href="/programs"><%= content.homepage.hero.cta_secondary %></a></div>
+    <ul class="hero__bullets"><% (content.homepage.bullets||[]).forEach(function(b){ %><li><%= b %></li><% }) %></ul>
+    </div><div class="hero__visual"><div class="visual-card"><div class="visual-card__grid">
+    <div class="chip">🎯 Goals</div><div class="chip">🧭 Logic</div><div class="chip">💬 Communication</div><div class="chip">🧩 Block → Python</div>
+    <div class="chip">🕹️ Games</div><div class="chip">📊 Data</div><div class="chip">🧪 Projects</div><div class="chip">🎙️ Presentations</div>
+    </div><div class="visual-card__footer">Future-Ready Skills</div></div></div></div></section>
+    <section class="how-mini section"><div class="container"><h2 class="section__title">How It Works</h2>
+    <div class="grid-3"><% (content.homepage.how||[]).forEach(function(s){ %><div class="step reveal">
+    <div class="icon-circle" aria-hidden="true"><%= s.icon %></div><h3><%= s.title %></h3><p><%= s.text %></p></div><% }) %></div>
+    <div class="center mt-32"><a class="btn btn--primary" href="/how-it-works">See the full process</a></div></div></section>
+    <section class="testimonials section section--alt"><div class="container"><h2 class="section__title">What Families Say</h2>
+    <div class="grid-3"><% (content.homepage.testimonials||[]).forEach(function(t){ %><figure class="quote reveal">
+    <blockquote>“<%= t.quote %>”</blockquote><figcaption>— <%= t.by %></figcaption></figure><% }) %></div></div></section>
+    <section class="cta-band"><div class="container cta__grid"><div><h2 class="cta__title">Ready to begin?</h2>
+    <p class="cta__subtitle">Book a trial, meet your mentor, and see a real mini-lesson.</p></div>
+    <div class="cta__actions"><a class="btn btn--light" href="/how-it-works#book">Book a Trial</a>
+    <a class="btn btn--ghost" href="/tutors">Find Your Perfect Tutor</a></div></div></section>
+    </main><%- include('partials/footer') %></body></html>
+    

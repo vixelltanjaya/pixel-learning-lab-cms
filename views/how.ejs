@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>How It Works • <%= content.site.name %></title>
+    <meta name="description" content="Create a profile, find your perfect tutor, preview their style, and book a session to start learning.">
+    <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/css/styles.css"></head>
+    <body data-page="how"><a class="skip-link" href="#main">Skip to content</a><%- include('partials/header') %><main id="main" tabindex="-1">
+    <section class="page-hero"><div class="container narrow"><h1>How It Works</h1><p class="lead">We make it simple and empowering to get started.</p></div></section>
+    <section class="section"><div class="container steps">
+    <% (content.how.steps||[]).forEach(function(s){ %><article class="step-card reveal"><div class="icon-circle" aria-hidden="true"><%= s.icon %></div>
+    <div><h2><%= s.title %></h2><p><%= s.text %></p></div></article><% }) %>
+    <article class="step-card reveal" id="book"><div class="icon-circle" aria-hidden="true">🚀</div><div>
+    <h2>Book a Session & Start Learning</h2><p>Pick a time, choose a plan, and launch. Your tutor adapts pacing and projects weekly, and you’ll see progress updates aligned to your goals.</p>
+    <form class="book-form" action="#" method="post" onsubmit="event.preventDefault();alert('Thanks! We will contact you to confirm your trial.');">
+    <div class="grid-3"><label>Student name<input required type="text" name="name" placeholder="Student name"></label>
+    <label>Age<input required type="number" min="1" max="18" name="age" placeholder="10"></label><label>Focus area
+    <select name="focus"><option>Block Coding</option><option>Python</option><option>Web / JS</option><option>Game Dev</option><option>Data / ML (intro)</option></select>
+    </label></div><label>Goal (one sentence)<textarea name="goal" rows="3" placeholder="Build a simple game and present it to family."></textarea></label>
+    <button class="btn btn--primary" type="submit">Request a Trial</button></form></div></article></div></section>
+    <section class="section section--alt"><div class="container narrow"><h2>Our Perfect Match System</h2><p><%= content.how.perfectMatch %></p></div></section>
+    </main><%- include('partials/footer') %></body></html>
+    

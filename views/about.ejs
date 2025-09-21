@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>About • <%= content.site.name %></title><meta name="description" content="Our mission and philosophy—why we teach Coding with Math and English together.">
+    <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/css/styles.css"></head>
+    <body data-page="about"><a class="skip-link" href="#main">Skip to content</a><%- include('partials/header') %><main id="main" tabindex="-1">
+    <section class="page-hero"><div class="container narrow"><h1>About <%= content.site.name %></h1>
+    <p class="lead">We’re closing the tech talent gap by growing well-rounded innovators from the earliest years.</p></div></section>
+    <section class="section"><div class="container narrow"><h2>Our Mission</h2><p><%= content.about.mission %></p></div></section>
+    <section class="section section--alt"><div class="container narrow"><h2>Our Philosophy</h2>
+    <% (content.about.philosophy||[]).forEach(function(p){ %><p><%= p %></p><% }) %></div></section>
+    <section class="section"><div class="container narrow"><h2>Founder’s Note</h2>
+    <% (content.about.founderNote||[]).forEach(function(p){ %><p><%= p %></p><% }) %></div></section>
+    </main><%- include('partials/footer') %></body></html>
+    

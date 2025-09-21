@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Admin Login • <%= content.site.name %></title><link rel="stylesheet" href="/assets/css/styles.css">
+<style>.login{max-width:420px;margin:18vh auto;padding:20px}</style></head><body>
+<div class="login card"><h1>Admin Login</h1><% if (error){ %><div class="flash danger"><%= error %></div><% } %>
+<form method="post" action="/admin/login"><label>Password<input type="password" name="password" placeholder="••••••••" required></label>
+<button class="btn btn--primary" type="submit">Sign in</button></form>
+<p class="tiny text-muted">Tip: set <code>ADMIN_PASSWORD</code> env variable.</p></div></body></html>

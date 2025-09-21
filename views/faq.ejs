@@ -1,0 +1,8 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FAQ • <%= content.site.name %></title><meta name="description" content="Answers to common questions about Pixel Learning Lab.">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/css/styles.css"></head>
+<body data-page="faq"><a class="skip-link" href="#main">Skip to content</a><% include partials/header %><main id="main" tabindex="-1">
+<section class="page-hero"><div class="container narrow"><h1>Frequently Asked Questions</h1><p class="lead">Quick answers to help you decide with confidence.</p></div></section>
+<section class="section"><div class="container narrow"><% (content.faq.items||[]).forEach(function(it){ %>
+<details class="faq"><summary><%= it.q %></summary><div><%= it.a %></div></details><% }) %></div></section>
+</main><% include partials/footer %></body></html>
